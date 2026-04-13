@@ -7,29 +7,25 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="navbar">
-  <div class="logo">NOSA</div>
 
-  <!-- Hamburger Icon -->
-  <div class="hamburger" onclick="toggleMenu()">
+  <header>
+<nav class="navbar">
+  <div class="logo">NOSA</div>
+  <div class="hamburger" id="hamburger">
     <span></span>
     <span></span>
     <span></span>
   </div>
+ <ul class="nav-links" id="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="skills.html">Skills</a></li>
+  <li><a href="projects.html">Projects</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
 
-  <nav class="nav-links" id="navLinks">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="skills.html">Skills</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+</nav>
 </header>
-
-
-
-
-
 
   <!-- ABOUT SECTION -->
  <section class="about">
@@ -93,13 +89,14 @@
   }
 </script>
 <script>
-function toggleMenu() {
-  const navLinks = document.getElementById("navLinks");
-  const hamburger = document.querySelector(".hamburger");
-  navLinks.classList.toggle("active");
-  hamburger.classList.toggle("open");
-}
-</script>
+ const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('nav-links');
 
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  navLinks.classList.toggle('active');
+});
+
+</script>
 </body>
 </html>
