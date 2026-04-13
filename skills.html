@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Nosa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">NOSA</div>
+
+  <!-- Hamburger Icon -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><h3>Frontend</h3><p>React, Next.js, JavaScript, HTML, CSS</p></div>
+      <div class="skill-card"><h3>Backend</h3><p>Node.js, Express, Python</p></div>
+      <div class="skill-card"><h3>Tools</h3><p>Git, Tailwind CSS, VSCode</p></div>
+    </div>
+  </section>
+
+  <footer class="footer"> ... </footer>
+<script>
+  function toggleMenu() {
+    const nav = document.getElementById('navLinks');
+    nav.classList.toggle('active');
+  }
+</script>
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById("navLinks");
+  const hamburger = document.querySelector(".hamburger");
+  navLinks.classList.toggle("active");
+  hamburger.classList.toggle("open");
+}
+</script>
+
+
+</body>
+</html>

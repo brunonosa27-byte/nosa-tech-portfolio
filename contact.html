@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Nosa</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+ <header class="navbar">
+  <div class="logo">NOSA</div>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+
+  <section id="contact" class="contact">
+    <h2>Let's Connect</h2>
+    <p>Get in touch and let's work together.</p>
+    <div class="contact-info">
+     <span>Email: 
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=brunonosa27@gmail.com&su=Portfolio+Inquiry&body=Hi+Nosa,+I+saw+your+portfolio+and+would+like+to+chat+about+a+project." 
+     target="_blank">
+    brunonosa27@gmail.com
+  </a>
+</span>
+
+
+      <div class="social-buttons">
+        <a href="https://github.com/brunonosa27-byte" class="btn github" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/" class="btn linkedin" target="_blank">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+      <a href="https://wa.me/2348107304412?text=Hi%20Nosa,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20chat!" 
+         class="btn primary" target="_blank">
+         <i class="fab fa-whatsapp"></i> Hire Me
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nosa | All Rights Reserved</p>
+</footer>
+
+<script>
+    const currentYear = new Date().getFullYear();
+    document.getElementById("year").textContent = currentYear;
+</script>
+
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navLinks');
+      nav.classList.toggle('active');
+    }
+  </script>
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById("navLinks");
+  const hamburger = document.querySelector(".hamburger");
+  navLinks.classList.toggle("active");
+  hamburger.classList.toggle("open");
+}
+</script>
+
+
+</body>
+</html>

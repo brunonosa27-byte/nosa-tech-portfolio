@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosa | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">NOSA</div>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+   <h1>
+  I build fast, <span id="flip"></span> web applications
+</h1>
+
+
+      <p>Hi, I'm Nosa — a Frontend & Backend Developer with a passion for creating efficient and innovative solutions.</p>
+      <div class="hero-buttons">
+        <a href="projects.html" class="btn primary">View Projects</a>
+        <a href="contact.html" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image">
+    <div class="image-glow"></div>
+    <div class="profile-container">
+      <img src="./Screenshot 2026-04-12 165025.png" alt="Profile Picture" class="profile-pic" />
+    </div>
+  </div>
+  </section>
+
+<footer class="footer">
+    <p>© <span id="year"></span> Nosa | All Rights Reserved</p>
+</footer>
+
+<script>
+    const currentYear = new Date().getFullYear();
+  
+    document.getElementById("year").textContent = currentYear;
+</script>
+
+<script>
+  function toggleMenu() {
+    const nav = document.getElementById('navLinks');
+    nav.classList.toggle('active');
+  }
+</script>
+<script>
+  var typed = new Typed("#flip", {
+    strings: ["Scalable", "Reliable", "Innovative", "Efficient"], // alternatives
+    typeSpeed: 200,
+    backSpeed: 100,
+    loop: true
+  });
+</script>
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById("navLinks");
+  const hamburger = document.querySelector(".hamburger");
+  navLinks.classList.toggle("active");
+  hamburger.classList.toggle("open");
+}
+</script>
+
+
+
+</body>
+</html>

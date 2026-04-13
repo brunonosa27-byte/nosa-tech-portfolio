@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Nosa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">NOSA</div>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+
+
+
+  <section id="projects" class="projects">
+     <section class="projects">
+    <h2>Featured Projects</h2>
+    <div class="projects-grid">
+      
+      <!-- GastronoMe -->
+      <div class="project-card gastronome">
+        <div class="overlay">
+          <h3>GastronoMe</h3>
+          <p>A modern recipe sharing platform with a focus on culinary creativity.</p>
+          <div class="project-buttons">
+            <a href="https://gastronome-restaurant.vercel.app/" class="btn primary">Live Demo</a>
+            <a href="https://github.com/brunonosa27-byte/GastronoMe-Resturant" class="btn secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PrimeStone Builders -->
+      <div class="project-card primestone">
+        <div class="overlay">
+          <h3>PrimeStone Builders</h3>
+          <p>A construction company website with a focus on modern design and user experience.</p>
+          <div class="project-buttons">
+            <a href="https://primestone-builders-project.vercel.app/" class="btn primary">Live Demo</a>
+            <a href="https://github.com/brunonosa27-byte/primestone-builders-project" class="btn secondary">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portfolio Case Study -->
+      <div class="project-card portfolio">
+        <div class="overlay">
+          <h3>Portfolio Case Study</h3>
+          <p>In-depth look at my personal portfolio build.</p>
+          <div class="project-buttons">
+            <a href="./portfolio case study.pdf" class="btn primary">Read Case Study</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    // Scroll-in animation
+    const cards = document.querySelectorAll('.project-card');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    cards.forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+  <footer class="footer"> ... </footer>
+<script>
+  function toggleMenu() {
+    const nav = document.getElementById('navLinks');
+    nav.classList.toggle('active');
+  }
+</script>
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById("navLinks");
+  const hamburger = document.querySelector(".hamburger");
+  navLinks.classList.toggle("active");
+  hamburger.classList.toggle("open");
+}
+</script>
+
+
+</body>
+</html>

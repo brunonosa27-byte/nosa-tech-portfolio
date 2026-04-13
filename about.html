@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Nosa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">NOSA</div>
+
+  <!-- Hamburger Icon -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+
+
+
+
+  <!-- ABOUT SECTION -->
+ <section class="about">
+  <div class="about-grid">
+    <!-- Left Column: Profile Image -->
+    <div class="about-image">
+      <div class="image-glow"></div>
+      <div class="profile-container">
+        <img src="./what pic.jpeg" alt="Profile Picture" class="profile-pic" />
+      </div>
+    </div>
+
+    <!-- Right Column: Text Content -->
+    <div class="about-text">
+      <h2>About Me</h2>
+      <h3>Problem Solver & Tech Enthusiast</h3>
+      <div class="underline"></div>
+
+      <!-- Profile Summary -->
+      <p>
+        I’m Emuze Nosa, a passionate Web Developer with 3+ years of experience designing creative and responsive websites. 
+        I specialize in UX/UI, HTML, CSS, and JavaScript, with a strong focus on building impactful web applications that 
+        meet global standards.
+      </p>
+
+      <!-- Skills Highlight -->
+      <div class="skills-highlight">
+        <h4>Core Skills</h4>
+        <ul>
+          <li>UX/UI Design</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Problem-Solving & Time Management</li>
+          <li>Strong Communication & Creative Ability</li>
+        </ul>
+      </div>
+
+      <!-- Education -->
+      <div class="education-highlight">
+        <h4>Education</h4>
+        <p><strong>High School:</strong> Jethrone Eagles Academy (2020–2025)</p>
+        <p><strong>Bachelor in Web Design:</strong> Confluence Institute of Science and Technology University (2025–2030)</p>
+      </div>
+
+      <!-- Personal Statement -->
+      <div class="quote-box">
+        <p>
+          “A Nigerian student web developer driven by global standards, continuous learning, and the ambition to study and 
+          work in Germany while building technology that creates real-world impact.”
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer"> ... </footer>
+<script>
+  function toggleMenu() {
+    const nav = document.getElementById('navLinks');
+    nav.classList.toggle('active');
+  }
+</script>
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById("navLinks");
+  const hamburger = document.querySelector(".hamburger");
+  navLinks.classList.toggle("active");
+  hamburger.classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
